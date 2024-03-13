@@ -7,7 +7,7 @@
 - One-to-many relationship with StudentProfile (Parents can have dependents and must be able to access their child's records)
 - One-to-many relationship with Session (One user can have multiple sessions)
 - One-to-one relationship with Image (User has one Image)
-
+<br>
 ```mermaid
 classDiagram
     class User {
@@ -23,7 +23,7 @@ classDiagram
         +Image? image
     }
 ```
-<br/><br/>
+</br>
 
 ## EmployeeProfile
 - One-to-one relationship with User (An employee is also a user and shares the properties of a user)
