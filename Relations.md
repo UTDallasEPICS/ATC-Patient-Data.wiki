@@ -118,7 +118,7 @@ classDiagram
     }
 ```
 <br/><br/>
-```mermaid
+
 Exports:
 - Administrator
 - Technician
@@ -131,5 +131,5 @@ Exports:
 Research Questions:
 - Can one client have multiple BCBA's/Technicians?
 - What's the distinction between an Administrator and BCBA, do we need one?
-- 
-<br/><br/>
+- How many employees are involved in a session?
+
