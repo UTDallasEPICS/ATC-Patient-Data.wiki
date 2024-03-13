@@ -22,6 +22,8 @@ classDiagram
         +Image? image
     }
 ```
+<br/><br/>
+
 
 ## EmployeeProfile
 - One-to-one relationship with User (An employee is also a user and shares the properties of a user)
