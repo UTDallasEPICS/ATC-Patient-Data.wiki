@@ -39,7 +39,7 @@ classDiagram
         +Sessions[] Session
     }
 ```
-<br/><br/>
+<br></br>
 
 ## StudentProfile
 - Many-to-many relationship with User (StudentProfile can have multiple parents. This allows the parents to be associated with  students)
@@ -58,7 +58,7 @@ classDiagram
         +User user
     }
 ```
-<br/><br/>
+<br></br>
 ## Behavior
 - Note: At a high level, behavior, program, and session are interlated models. Essentially, each session needs data from past sessions for us to be able to track the goals and progress of every client. Every new session needs access to past data which is provided by the data model and transferred to Sessions by the program model at the backend. Thus, the need for a Behavior model is necessary for every new session to have access to data from the past sessions.
 ```mermaid
@@ -73,7 +73,7 @@ classDiagram
         +DataType datatype
     }
 ```
-<br/><br/>
+<br></br>
 ## Session
 - Many-to-one relationship with StudentProfile (Each session belongs to one student profile)
 - Many-to-one relationship with EmployeeProfile (Each session belongs to one employee profile, linking sessions to the employee conducting the session.)
@@ -92,7 +92,7 @@ classDiagram
         +User? User
     }
 ```
-<br/><br/>
+<br></br>
 ## Program
 - Many-to-one relationship with StudentProfile (Every program belongs to one student ).
 ```mermaid
@@ -104,7 +104,7 @@ classDiagram
         +StudentProfile student
     }
 ```
-<br/><br/>
+<br></br>
 
 ## Image
 - One-to-one relationship with User (A User has one Image)
@@ -117,7 +117,7 @@ classDiagram
         +User user
     }
 ```
-<br/><br/>
+<br></br>
 
 Exports:
 - Administrator
