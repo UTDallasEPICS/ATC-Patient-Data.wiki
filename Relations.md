@@ -132,4 +132,5 @@ Research Questions:
 - Can one client have multiple BCBA's/Technicians?
 - What's the distinction between an Administrator and BCBA, do we need one?
 - How many employees are involved in a session?
+- Could funders be categorized for a dropdown list or do they need to be specific for each student?
 
